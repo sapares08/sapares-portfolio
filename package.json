@@ -1,0 +1,21 @@
+{
+  "name": "sapares-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node setup.js",
+    "backup": "node backup.js",
+    "restore": "node restore.js",
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1194.0",
+    "nodemailer": "^10.6.10",
+    "pg": "^8.23.1"
+  }
+}

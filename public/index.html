@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sapares — aspiring software developer and builder.">
+  <meta name="theme-color" content="#050914">
+  <title>Sapares | Software Developer</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="Sapares home"><span class="brand-mark">S</span><span id="brand-name">SAPARES</span></a>
+      <button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#experiments">Lab</a><a href="#journey">Journey</a><a class="nav-contact" href="#contact">Contact ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-grid"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span><span id="role">Aspiring Software Developer</span></p>
+          <h1 id="hero-name">Sapares<span class="accent">.</span></h1>
+          <p id="tagline" class="tagline">Ideas are everywhere.<br>I turn them into <span>working systems.</span></p>
+          <div class="hero-actions"><a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="button secondary" href="#about">About me <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-parallax">
+            <svg class="system-art" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="aura"><stop stop-color="#2775ff" stop-opacity=".46"/><stop offset="1" stop-color="#144cbd" stop-opacity="0"/></radialGradient>
+                <linearGradient id="orbit" x2="1" y2="1"><stop stop-color="#72d8ff"/><stop offset=".48" stop-color="#246cff"/><stop offset="1" stop-color="#16336e" stop-opacity=".2"/></linearGradient>
+                <filter id="node-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              </defs>
+              <circle cx="300" cy="300" r="298" fill="url(#aura)"/>
+              <g class="orbit-lines" fill="none" stroke="url(#orbit)">
+                <circle cx="300" cy="300" r="244" stroke-dasharray="2 8" opacity=".7"/>
+                <circle cx="300" cy="300" r="222" opacity=".5"/>
+                <ellipse cx="300" cy="300" rx="264" ry="137" transform="rotate(-28 300 300)" opacity=".75"/>
+                <ellipse cx="300" cy="300" rx="247" ry="151" transform="rotate(38 300 300)" opacity=".45"/>
+                <circle cx="300" cy="300" r="185" stroke-dasharray="38 15 2 15" opacity=".65"/>
+              </g>
+              <g id="network-lines" stroke="#3489ff" stroke-width="1" opacity=".55"></g>
+              <g id="network-nodes" fill="#8cdcff" filter="url(#node-glow)"></g>
+            </svg>
+            <div id="portrait" class="portrait"></div>
+          </div>
+          <span class="art-label"><span class="label-line"></span> SYSTEM CORE / 01</span>
+        </div>
+      </div>
+      <div class="wrap hero-bottom"><a href="#about">↓ &nbsp; SCROLL TO EXPLORE</a><span>01 / 07</span></div>
+    </section>
+    <section id="about" class="section wrap" hidden></section>
+    <section id="skills" class="section wrap"></section>
+    <section id="projects" class="section wrap"></section>
+    <section id="experiments" class="section wrap" hidden></section>
+    <section id="journey" class="section wrap" hidden></section>
+    <section id="contact" class="section wrap"></section>
+  </main>
+  <footer class="site-footer wrap"><span>© <span id="year"></span> <span id="footer-name">Sapares</span></span><a href="/admin">Private dashboard</a><a href="#home">Back to top ↑</a></footer>
+  <p id="load-error" class="load-error" hidden>Portfolio content could not be loaded. Please refresh the page.</p>
+</body>
+</html>
